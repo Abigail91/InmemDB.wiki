@@ -1,4 +1,4 @@
-**Instituto Tecnológico de Costa Rica**
+`center`**Instituto Tecnológico de Costa Rica**
 
 **Algoritmos y Estructuras de Datos**
 
